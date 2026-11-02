@@ -39,6 +39,8 @@ With `update_all` (Downloader 2.4 or newer, which update_all keeps up to date):
 
 The menu entry starts ScummVM's launcher, where your games are once you have added them: *Add Game...* adds the game in a folder you pick, *Mass Add...* (the arrow beside *Add Game...*) every game in a folder and in the folders in it, so picking `games/dnk/ScummVM/` itself, where the browser starts, adds them all. That list, ScummVM's settings and those of each game are in `games/dnk/ScummVM/scummvm.ini`, saved games in `games/dnk/ScummVM/saves/` (on the USB drive, if the game data is there). The game's log is in `/media/fat/logs/dnk/ScummVM/scummvm.log`.
 
+ScummVM's extras folder is `games/dnk/ScummVM/extras/` (on the USB drive, if the game data is there), which ScummVM makes when it first starts. Eight of Sierra's games play their General MIDI music properly only with the patch from Sierra's *General MIDI Utility*: EcoQuest 1, Hoyle 3, Leisure Suit Larry 1 (the enhanced version) and 5, Conquest of the Longbow, Space Quest 1 (the enhanced version) and 4, and Mixed-Up Fairy Tales. Copy the utility's `*.PAT` files into the extras folder, and ScummVM picks the right one for each game. Without the patch ScummVM tells you so when the game starts, and the music sounds wrong; the OSD's *Music* set to *FM chip* plays the game's AdLib music instead.
+
 ## The launcher
 
 <p align="center"><img src="https://raw.githubusercontent.com/ItsDanik/Hybrid_MiSTer/main/docs/launcher.png" alt="The launcher's screen" width="70%"></p>
